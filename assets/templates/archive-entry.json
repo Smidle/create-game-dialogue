@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "sample-scene",
+  "title": "A Decision Before Dusk",
+  "location": "Mountain Pass / Late Afternoon",
+  "summary": "Two travelers choose whether to continue before the weather closes in.",
+  "dialogue": "dialogue.json",
+  "background": "background.png",
+  "light_background": false,
+  "characters": [
+    {
+      "id": "character-a",
+      "speaker": "Character A",
+      "side": "left",
+      "portrait": "characters/character-a.png"
+    },
+    {
+      "id": "character-b",
+      "speaker": "Character B",
+      "side": "right",
+      "portrait_manifest": "characters/character-b/portrait-manifest.json"
+    }
+  ]
+}

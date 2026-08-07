@@ -1,0 +1,36 @@
+{
+  "start": "opening",
+  "nodes": {
+    "opening": {
+      "speaker": "Character A",
+      "side": "left",
+      "text": "We should decide before the weather turns.",
+      "next": "decision"
+    },
+    "decision": {
+      "speaker": "Character B",
+      "side": "right",
+      "text": "Then tell me which risk you would rather take.",
+      "choices": [
+        {
+          "label": "Take the high road.",
+          "next": "high_road"
+        },
+        {
+          "label": "Wait for clearer skies.",
+          "next": "wait"
+        }
+      ]
+    },
+    "high_road": {
+      "speaker": "Character A",
+      "side": "left",
+      "text": "The high road. We move now and keep each other in sight."
+    },
+    "wait": {
+      "speaker": "Character A",
+      "side": "left",
+      "text": "We wait. A careful hour is cheaper than a reckless night."
+    }
+  }
+}

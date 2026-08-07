@@ -1,0 +1,4 @@
+interface:
+  display_name: "游戏对话内容制作"
+  short_description: "制作角色立绘、场景背景、自然英文分支对白与内容质量检查"
+  default_prompt: "使用 $create-game-dialogue 为这个游戏场景制作角色立绘需求、背景图、自然英文分支对白和档案条目，并完成内容 QA。"
